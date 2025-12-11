@@ -2,8 +2,8 @@
 #include <vector>
 #include <thread>
 #include <cstdlib>
-#include "ze_api.h"
-#include "zes_api.h"
+#include "LevelZeroSDK/1.24.0/include/level_zero/ze_api.h"
+#include "LevelZeroSDK/1.24.0/include/level_zero/zes_api.h"
 #include "core/l0_core.h"
 #include "core/l0_sysman.h"
 #include "features/memory_advisor.h"

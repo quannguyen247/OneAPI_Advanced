@@ -1,6 +1,6 @@
 #pragma once
 #include <iostream>
-#include "ze_api.h"
+#include "../LevelZeroSDK/1.24.0/include/level_zero/ze_api.h"
 
 // Helper function to check results, will be used throughout the codebase
 inline void check(ze_result_t res, const char* func_name) {

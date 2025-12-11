@@ -12,8 +12,8 @@ CXX := g++
 TARGET := OneAPI_main.exe
 
 # Level Zero SDK paths
-LEVELZERO_INCLUDE := C:/Program Files/LevelZeroSDK/1.24.0/include/level_zero
-LEVELZERO_LIB := C:/Program Files/LevelZeroSDK/1.24.0/lib
+LEVELZERO_INCLUDE := LevelZeroSDK/1.24.0/include
+LEVELZERO_LIB := LevelZeroSDK/1.24.0/lib
 
 # Source files
 SOURCES := OneAPI_main.cpp core/l0_core.cpp core/l0_sysman.cpp \

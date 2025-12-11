@@ -1,6 +1,6 @@
 #pragma once
 #include <vector>
-#include "ze_api.h"
+#include "../LevelZeroSDK/1.24.0/include/level_zero/ze_api.h"
 #include "utils.h"
 
 class L0Manager {

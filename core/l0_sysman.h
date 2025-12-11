@@ -1,6 +1,6 @@
 #pragma once
-#include "ze_api.h"
-#include "zes_api.h"
+#include "../LevelZeroSDK/1.24.0/include/level_zero/ze_api.h"
+#include "../LevelZeroSDK/1.24.0/include/level_zero/zes_api.h"
 #include "l0_core.h"
 
 class SysmanManager {

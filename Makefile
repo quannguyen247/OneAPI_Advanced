@@ -42,7 +42,7 @@ OPENMP_FLAG := -fopenmp
 
 # Include and library paths
 INCLUDES := -I"$(LEVELZERO_INCLUDE)"
-LIBS := -L"$(LEVELZERO_LIB)" -lze_loader
+LIBS := -L"$(LEVELZERO_LIB)" 
 
 # Complete compilation flags
 CXXFLAGS := -std=c++17 $(OPT_FLAGS) $(WARN_FLAGS) $(MEMORY_FLAGS) $(OPENMP_FLAG) $(INCLUDES)
